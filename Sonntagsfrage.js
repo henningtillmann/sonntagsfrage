@@ -15,7 +15,7 @@
  https://github.com/henningtillmann/sonntagsfrage/blob/main/LICENSE
 
  Technische Anregungen aus Pull Request #5.
- Modernisierung: ChatGPT für Felix Ramberg.
+ Modernisierung: Felix Ramberg.
  Kein offizielles Release des Originalprojekts.
 
  DATENQUELLEN:
