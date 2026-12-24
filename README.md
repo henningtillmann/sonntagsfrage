@@ -554,8 +554,6 @@ Ebenso gilt der Dank den Betreibern von DAWUM und Wahlrecht.de, die durch ihre A
 
 ## Projektinformationen
 
-- Version: 3.0
-- Erstveröffentlichung des Forks: 24. Dezember 2026
 - [Originalprojekt](https://github.com/henningtillmann/sonntagsfrage)
 - [Quellcode](Sonntagsfrage.js)
 - [Änderungsprotokoll](changelog.md)
